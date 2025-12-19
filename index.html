@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      body {
+        background-color: #ededed;
+      }
+      @keyframes zoom-in-out {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.08);
+        }
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <!-- NAVBAR -->
+    <nav class="flex justify-between items-center px-6 mt-5 fixed top-0 left-0 w-full bg-[#ededed] z-50">
+      <!-- Brand -->
+      <h3 class="text-2xl md:text-3xl flex items-center inter">
+        <img src="img/sparkle.png" class="w-4 mr-1" alt="" />
+        FaizMuharram
+      </h3>
+
+      <!-- Desktop Menu -->
+      <div class="text-lg inter hidden md:flex">
+        <ul class="flex gap-16">
+          <li class="relative group">
+            <a href="#home">Home</a>
+          </li>
+          <li class="relative group">
+            <a href="#About">About Me</a>
+          </li>
+          <li class="relative group">
+            <a href="#Skill">Skill</a>
+          </li>
+          <li class="relative group">
+            <a href="#project">Project</a>
+          </li>
+          <li>
+            <img src="img/user.png" class="w-7" />
+          </li>
+        </ul>
+      </div>
+
+      <!-- HAMBURGER -->
+      <button id="menuBtn" class="md:hidden">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+   
+
+<!-- 🔥 TARUH DI SINI -->
+<div
+  id="overlay"
+  class="fixed inset-0 bg-black/40 opacity-0 pointer-events-none
+         transition-opacity duration-300 z-40 md:hidden"
+></div>
+
+<!-- MOBILE MENU -->
+<div
+  id="mobileMenu"
+  class="fixed top-[70px] left-0 w-full bg-[#ededed] md:hidden z-50
+         transform -translate-y-5 opacity-0
+         transition-all duration-300 ease-out"
+>
+  <ul class="flex flex-col gap-6 px-6 py-8 text-lg">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#About">About Me</a></li>
+    <li><a href="#Skill">Skill</a></li>
+    <li><a href="#project">Project</a></li>
+  </ul>
+</div>
+
+
+    <!-- SECTION MAIN -->
+    <section
+      id="home"
+      class="w-full mt-10 lg:mt-5 md:-mt-5 flex flex-col md:flex-row items-center justify-around relative"
+    >
+      <div class="hidden md:flex text-5xl inter h-screen items-end -rotate-90 ml-[-770px]">
+        <h1>
+          ポート <span class="ml-5">·</span>
+          <span class="ml-3">··</span>
+          <span class="text-4xl ml-3">✦</span>
+          <span class="text-4xl">✦</span>
+          <span class="text-4xl ml-2">✦</span>
+          <span class="text-6xl ml-14">Portofolio</span>
+        </h1>
+      </div>
+
+      <!-- TEXT CONTENT -->
+      <div class="flex flex-col mt-4 md:mt-[-170px] md:items-start items-center md:ml-4 text-center md:text-left px-4">
+        <h2 class="text-3xl md:text-4xl inter leading-tight animate-bounce font-extrabold tracking-tight">
+          Hello! aku... <br />
+          Ahmad Faiz Muharram
+        </h2>
+
+        <div class="w-[90%] md:w-[700px] border-b-2 border-black mt-4 mx-auto md:ml-auto md:mr-0"></div>
+
+        <h3 class="text-lg inter mt-6">Desainer UI/UX & Front-End - Enthusiast & Responsive Design</h3>
+
+        <p class="mt-6 text-sm md:text-base inter opacity-70">
+          Aku pelajar web programmer yang lagi grow dan terus belajar to the next level. <br />
+          I love creating clean & responsive website yang nyaman dipakai.
+        </p>
+
+        <p class="text-lg inter mt-4">Yuk kenalan lebih jauh, biar kamu tau siapa aku sebenarnya. 🚀</p>
+
+        <p class="text-2xl inter mt-4 md:ml-[170px]">𝐑𝐞𝐚𝐝𝐲 ?</p>
+
+        <button
+          class="px-10 py-3 border-2 border-black text-lg md:text-xl mt-3 rounded-md tracking-widest lg:ml-[120px] font-bold hover:bg-black hover:text-white transition inter animate-pulse"
+        >
+          <a href="#About">𝐓𝐚𝐩 𝐡𝐞𝐫𝐞</a>
+        </button>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="w-[250px] md:w-[350px] mt-6 md:mt-[-210px]">
+        <img src="img/pngwing.com (1).png" alt="" />
+      </div>
+    </section>
+    <br /><br /><br />
+    <!-- Tutup Landing Page -->
+
+    <!-- Buka About Me -->
+
+    <section
+      id="About"
+      class="w-full flex flex-col md:flex-row justify-around items-center relative fade-up opacity-0 translate-y-6 transition-all duration-700 delay-500 px-6 md:px-0"
+    >
+      <!-- KIRI / TEXT -->
+      <div class="flex flex-col relative md:ml-[20px] text-center md:text-left items-center md:items-start">
+        <h1 class="text-4xl md:text-5xl inter">
+          𝐀𝐡𝐦𝐚𝐝<br />
+          𝐅𝐚𝐢𝐳 𝐌𝐮𝐡𝐚𝐫𝐫𝐚𝐦
+        </h1>
+
+        <p class="inter mt-6 md:mt-8 opacity-70">
+          Halo! Namaku Faiz — seorang santri yang lahir di Bekasi,<br class="hidden md:block" />
+          04 Januari 2010.
+        </p>
+
+        <!-- Jepang (HIDDEN DI MOBILE) -->
+        <p
+          class="hidden md:block text-6xl tracking-widest font-thin -rotate-90 absolute left-20 bottom-[250px] md:left-[-90px]"
+        >
+          ファイズ
+        </p>
+
+        <!-- CONTACT -->
+        <div class="mt-16 md:mt-[400px]">
+          <div class="border-t-2 border-b-2 border-black py-4 inline-block px-4">
+            <h2 class="text-2xl md:text-4xl inter flex items-center gap-3">
+              <img class="w-6 md:w-auto" src="img/pointing-right.png" alt="" />
+              <a
+                href="#contact"
+                class="transition-all duration-300 hover:opacity-50 hover:tracking-widest animate-pulse"
+              >
+                𝐂𝐨𝐧𝐭𝐚𝐜𝐭 𝐌𝐞 ✉︎
+              </a>
+            </h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOTO -->
+      <div
+        class="w-[260px] h-[260px] md:w-[430px] md:h-[430px] rounded-full overflow-hidden md:ml-[-100px] mt-12 md:mt-[-50px] shadow-sm shadow-black hover:scale-110 transition-all duration-500 ease-out"
+      >
+        <img src="img/Gambar WhatsApp 2025-12-13 pukul 13.10.37_4270f3ca.jpg" class="w-full h-full object-cover" />
+      </div>
+
+      <!-- DETAIL SCHOOL -->
+      <div class="mt-16 md:mt-0 md:ml-[-80px] md:mb-[-250px] text-center md:text-left">
+        <div class="border-t-2 border-b-2 border-black py-4 inline-block px-4 w-full md:w-[500px]">
+          <h2 class="text-3xl md:text-4xl inter">𝐃𝐞𝐭𝐚𝐢𝐥 𝐒𝐜𝐡𝐨𝐨𝐥</h2>
+        </div>
+
+        <p class="inter mt-6 opacity-70">
+          Santri Mahad <b>SMA IT HSI Purworejo</b> yang menggabungkan<br class="hidden md:block" />
+          nilai agama dengan teknologi melalui pembelajaran<br class="hidden md:block" />
+          IT dan pemrograman🖳.
+        </p>
+      </div>
+    </section>
+
+    <!-- tutup about me -->
+
+    <!--  buka Skill -->
+
+    <section
+      id="Skill"
+      class="flex flex-col justify-end mt-28 lg:ml-[1150px] max-lg:ml-0 max-lg:items-center relative fade-up opacity-0 translate-y-6 transition-all duration-700 delay-500"
+    >
+      <!-- TITLE -->
+      <div class="max-lg:text-center">
+        <h1 class="text-5xl inter tracking-normal">𝐌𝐘 𝐒𝐊𝐈𝐋𝐋 ✧</h1>
+        <p class="opacity-70 inter">SMA IT HSI BOARDING SCHOOL</p>
+
+        <!-- GARIS -->
+        <div
+          class="h-[2px] border-b-2 border-black mt-6 lg:w-[750px] lg:ml-[-490px] max-lg:w-[200px] max-lg:ml-0"
+        ></div>
+      </div>
+
+      <!-- SKILL ITEM -->
+      <div class="mt-16 w-full max-lg:px-6">
+        <!-- HTML -->
+        <div class="mb-10">
+          <h3 class="inter text-xl flex justify-between items-center lg:ml-[-450px]">
+            HTML 🖳
+            <span class="text-orange-500 lg:mr-[50px]">80%</span>
+          </h3>
+
+          <div class="bg-white h-[10px] rounded-xl mt-3 w-full lg:w-[750px] lg:ml-[-460px]"></div>
+          <div class="bg-orange-500 h-[10px] rounded-xl mt-[-10px] w-[80%] lg:w-[500px] lg:ml-[-460px]"></div>
+        </div>
+
+        <!-- CSS -->
+        <div class="mb-10">
+          <h3 class="inter text-xl flex justify-between items-center lg:ml-[-450px]">
+            CSS ♨
+            <span class="text-orange-500 lg:mr-[50px]">50%</span>
+          </h3>
+
+          <div class="bg-white h-[10px] rounded-xl mt-3 w-full lg:w-[750px] lg:ml-[-460px]"></div>
+          <div class="bg-orange-500 h-[10px] rounded-xl mt-[-10px] w-[50%] lg:w-[400px] lg:ml-[-460px]"></div>
+        </div>
+
+        <!-- ChatGPT -->
+        <div class="mb-10">
+          <h3 class="inter text-xl flex justify-between items-center lg:ml-[-450px]">
+            ChatGPT ☣
+            <span class="text-orange-500 lg:mr-[50px]">60%</span>
+          </h3>
+
+          <div class="bg-white h-[10px] rounded-xl mt-3 w-full lg:w-[750px] lg:ml-[-460px]"></div>
+          <div class="bg-orange-500 h-[10px] rounded-xl mt-[-10px] w-[60%] lg:w-[450px] lg:ml-[-460px]"></div>
+        </div>
+
+        <!-- PUBLIC SPEAKING -->
+        <div class="mb-10">
+          <h3 class="inter text-xl flex justify-between items-center lg:ml-[-450px]">
+            Public Speaking 🎤︎︎
+            <span class="text-orange-500 lg:mr-[50px]">95%</span>
+          </h3>
+
+          <div class="bg-white h-[10px] rounded-xl mt-3 w-full lg:w-[750px] lg:ml-[-460px]"></div>
+          <div class="bg-orange-500 h-[10px] rounded-xl mt-[-10px] w-[95%] lg:w-[700px] lg:ml-[-460px]"></div>
+        </div>
+      </div>
+    </section>
+    <!-- tutup SKill -->
+
+    <!-- Buka Project -->
+
+    <section class="mt-36 relative fade-up opacity-0 translate-y-6 transition-all duration-700 delay-500" id="project">
+      <!-- JUDUL -->
+      <div class="text-center flex flex-col px-4">
+        <h2 class="text-5xl inter">𝐌𝐘 𝐏𝐑𝐎𝐉𝐄𝐂𝐓 𝐖𝐎𝐑𝐊 ☕︎</h2>
+        <h4 class="inter mt-1">SMA IT HSI BOARDING SCHOOL PROJECT</h4>
+
+        <!-- GARIS -->
+        <span class="hidden lg:block w-[1100px] border-b-2 border-black mx-auto mt-12"></span>
+        <span class="lg:hidden w-full border-b-2 border-black mt-8"></span>
+      </div>
+
+      <!-- CARD WRAPPER -->
+      <div class="mt-24 flex flex-col lg:flex-row lg:flex-wrap gap-20 items-center justify-center">
+        <!-- CARD 1 -->
+        <div class="w-full flex flex-col items-center lg:w-auto">
+          <h2 class="inter text-4xl tracking-wider">𝐀𝐑𝐀𝐁𝐈𝐘𝐀𝐇</h2>
+          <img class="w-10 mt-1" src="img/down-arrow (2).png" alt="" />
+
+          <div class="relative mt-4 w-full max-w-[650px] rounded-lg overflow-hidden shadow-lg shadow-black group">
+            <a href="arabiyyah.html">
+              <img
+                src="img/le-mucky-mlrvFH9VNZk-unsplash.jpg"
+                class="w-full transition-transform duration-500 group-hover:scale-95"
+                alt=""
+              />
+            </a>
+
+            <!-- GRADIENT ¼ -->
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-gradient-to-t from-white/95 via-white/60 to-transparent"
+            ></div>
+
+            <!-- ICON -->
+            <div
+              class="absolute bottom-28 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+            >
+              <img
+                src="img/press-button (1).png"
+                class="w-20 mb-3 animate-[zoom-in-out_3s_ease-in-out_infinite]"
+                alt=""
+              />
+              <h1 class="inter text-white text-2xl tracking-widest">PENCET</h1>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="w-full flex flex-col items-center lg:w-auto">
+          <h2 class="inter text-4xl tracking-wider">𝐃𝐈𝐍𝐈𝐘𝐘𝐀𝐇</h2>
+          <img class="w-10 mt-1" src="img/down-arrow (2).png" alt="" />
+
+          <div class="relative mt-4 w-full max-w-[650px] rounded-lg overflow-hidden shadow-lg shadow-black group">
+            <a href="diniyyah.html">
+              <img
+                src="img/haci-elmas-uyDdZgW3q-M-unsplash.jpg"
+                class="w-full transition-transform duration-500 group-hover:scale-95"
+                alt=""
+              />
+            </a>
+
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-gradient-to-t from-white/95 via-white/60 to-transparent"
+            ></div>
+
+            <div
+              class="absolute bottom-28 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+            >
+              <img
+                src="img/press-button (1).png"
+                class="w-20 mb-3 animate-[zoom-in-out_3s_ease-in-out_infinite]"
+                alt=""
+              />
+              <h1 class="inter text-white text-2xl tracking-widest">PENCET</h1>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="w-full flex flex-col items-center lg:w-auto">
+          <h2 class="inter text-4xl tracking-wider text-center">𝐈𝐓 𝐏𝐑𝐎𝐆𝐑𝐀𝐌𝐌𝐄𝐑</h2>
+          <img class="w-10 mt-1" src="img/down-arrow (2).png" alt="" />
+
+          <div class="relative mt-4 w-full max-w-[650px] rounded-lg overflow-hidden shadow-lg shadow-black group">
+            <a href="IT.html">
+              <img
+                src="img/trevor-vannoy-ufnhDMFOZ_M-unsplash.jpg"
+                class="w-full transition-transform duration-500 group-hover:scale-95"
+                alt=""
+              />
+            </a>
+
+            <div
+              class="absolute bottom-0 left-0 w-full h-1/4 bg-gradient-to-t from-white/95 via-white/60 to-transparent"
+            ></div>
+
+            <div
+              class="absolute bottom-28 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+            >
+              <img
+                src="img/press-button (1).png"
+                class="w-20 mb-3 animate-[zoom-in-out_3s_ease-in-out_infinite]"
+                alt=""
+              />
+              <h1 class="inter text-white text-2xl tracking-widest">PENCET</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- buka contact -->
+
+    <section
+      class="mt-44 flex flex-col relative px-6 lg:px-0 fade-up opacity-0 translate-y-6 transition-all duration-700 delay-500"
+      id="contact"
+    >
+      <!-- GARIS & JUDUL -->
+      <div class="lg:ml-[150px]">
+        <div class="border-black border-b-2 w-full lg:w-[1200px] mx-auto lg:mx-0"></div>
+
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl mt-16 lg:mt-24 text-center lg:text-left lg:ml-[350px] inter">
+          𝐑𝐄𝐀𝐃𝐘 𝐓𝐎 𝐒𝐀𝐘 𝐇𝐄𝐋𝐋𝐎 ?
+        </h2>
+      </div>
+
+      <!-- BUTTON SOSMED -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:flex lg:justify-around gap-6 lg:gap-10 px-4 lg:px-0">
+        <!-- WhatsApp -->
+        <a
+          href="https://wa.me/6285187828553"
+          class="border-black py-4 px-6 text-lg inter border-2 hover:bg-black hover:text-white transition-all duration-500 ease-in-out rounded-xl flex items-center justify-center tracking-wider"
+        >
+          <img class="mr-3 w-6" src="img/whatsapp.png" alt="" />
+          WhatsApp
+        </a>
+
+        <!-- GitHub -->
+        <a
+          href="https://github.com/faiz64muharram-lgtm"
+          class="border-black py-4 px-6 text-lg inter border-2 hover:bg-black hover:text-white transition-all duration-500 ease-in-out rounded-xl flex items-center justify-center tracking-wider"
+        >
+          <img class="mr-3 w-6" src="img/github.png" alt="" />
+          GitHub
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://www.instagram.com/muslim.i.d/#"
+          class="border-black py-4 px-6 text-lg inter border-2 hover:bg-black hover:text-white transition-all duration-500 ease-in-out rounded-xl flex items-center justify-center tracking-wider"
+        >
+          <img class="mr-3 w-6" src="img/instagram.png" alt="" />
+          Instagram
+        </a>
+
+        <!-- TikTok -->
+        <a
+          href="https://www.tiktok.com/@fazzythebeat?is_from_webapp=1&sender_device=pc"
+          class="border-black py-4 px-6 text-lg inter border-2 hover:bg-black hover:text-white transition-all duration-500 ease-in-out rounded-xl flex items-center justify-center tracking-wider"
+        >
+          <img class="mr-3 w-6" src="img/tik-tok.png" alt="" />
+          TikTok
+        </a>
+      </div>
+    </section>
+
+    <footer class="mt-20 inter text-base sm:text-lg text-center lg:ml-[600px] lg:text-left">
+      &copy; 𝔄𝔥𝔪𝔞𝔡 𝔉𝔞𝔦𝔷 𝔐𝔲𝔥𝔞𝔯𝔯𝔞𝔪 𝔄𝔫𝔞𝔨 𝔎𝔞𝔪𝔭𝔲𝔫𝔤𝔞𝔫
+    </footer>
+
+    <!-- SCRIPT -->
+    <script>
+      lucide.createIcons();
+
+      const btn = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+    <!-- scroll -->
+    <script>
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove("opacity-0", "translate-y-6");
+              entry.target.classList.add("opacity-100", "translate-y-0");
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      document.querySelectorAll(".fade-up").forEach((el) => {
+        observer.observe(el);
+      });
+    </script>
+    <!-- navbar last -->
+    <script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const overlay = document.getElementById("overlay");
+
+  function openMenu() {
+    mobileMenu.classList.remove("opacity-0", "-translate-y-5");
+    mobileMenu.classList.add("opacity-100", "translate-y-0");
+
+    overlay.classList.remove("opacity-0", "pointer-events-none");
+    overlay.classList.add("opacity-100");
+  }
+
+  function closeMenu() {
+    mobileMenu.classList.add("opacity-0", "-translate-y-5");
+    mobileMenu.classList.remove("opacity-100", "translate-y-0");
+
+    overlay.classList.add("opacity-0", "pointer-events-none");
+    overlay.classList.remove("opacity-100");
+  }
+
+  menuBtn.addEventListener("click", openMenu);
+  overlay.addEventListener("click", closeMenu);
+</script>
+
+    
+  </body>
+</html>
